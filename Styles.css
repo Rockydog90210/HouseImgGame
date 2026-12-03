@@ -1,12 +1,17 @@
+html{
+	height:100%;
+}
 body{
-	background-color:#89a9b7;
-	overflow-x: hidden;
+	height:100%;
+	background-color:#b1d3e2;
+	 overflow-x: hidden;
 }
 .tittle {
 	font-family: Spectral;
 }
 .main {
 	text-align:center;
+	
 }
 .inLine {
 	display:inline;
@@ -18,38 +23,39 @@ body{
 	font-Size:17px;
 	font-weight:bold;
 }
-
 .list {
 	font-size: 19px;
 	text-align:left;
-	padding-bottom:20%;
 }
 #episodePNG{
 	border: solid black 5px;
 	margin-bottom: 5px;
-}
-#housePNG{
-	padding-left:1px;
 	width:100%;
 }
-
+#housePNG{
+	width:100%;
+}
 .centerPlease{
 	display: block;
 	margin-right: auto;
 	margin-left: auto;
 	text-align: center;
 }
-.footer{
-	background-color:#89a9b7;
-	width:100%;
-	box-shadow: 0 50vh 0 50vh #89a9b7;;
-}
-.guessDiv {
-	background-color:#b1d3e2;
-	width:100vh;
-	padding-bottom:5%;
-	margin:auto;
-}
 .sideDiv{
 	background-color:#9ec2d3;
+	
+}
+
+.guessDiv{
+	padding-bottom:5%;
+	background-color:#b1d3e2;
+	width:100vh;
+	width:100%;
+	margin:auto;
+}
+.footer{
+	background-color:#89a9b7;
+	width:100&;
+	max-height:100vh;
+	box-shadow: 0 50vh 0 50vh #89a9b7;;
 }
